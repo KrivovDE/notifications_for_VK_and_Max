@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vk-max-relay"
+version = "0.1.0"
+description = "Пересылка уведомлений VK и MAX в личный чат Telegram"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+vk-max-relay = "max_relay:main"
+
+[tool.setuptools]
+py-modules = ["max_relay"]
